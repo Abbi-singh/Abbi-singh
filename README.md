@@ -51,7 +51,7 @@
 
 * LinkedIn: \[Add your LinkedIn URL here]
 * Portfolio: \[Add your portfolio URL here]
-* Email: `your.email@example.com`
+* Email: `mrabbisingh75@gmail.com`
 
 ---
 
