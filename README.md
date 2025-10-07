@@ -49,7 +49,7 @@
 
 ### 🌐 Connect with me
 
-* LinkedIn: \[Add your LinkedIn URL here]
+* LinkedIn: \[https://www.linkedin.com/in/mr-abbi-singh-a9b0082a4
 * Portfolio: \[http://127.0.0.1:5500/idex.html]
 * Email: `mrabbisingh75@gmail.com`
 
